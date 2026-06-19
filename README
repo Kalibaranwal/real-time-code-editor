@@ -1,0 +1,94 @@
+# Real-Time Code Collaboration Tool
+
+A real-time collaborative code editor built using React, Node.js, Socket.IO, and Monaco Editor.
+
+## Features
+
+* Real-time code collaboration
+* Multiple users can join the same room
+* Instant code synchronization using WebSockets
+* Monaco Editor (VS Code editor experience)
+* Language selection support
+
+  * JavaScript
+  * Python
+  * Java
+  * C++
+* Room-based collaboration
+* Copy Room ID functionality
+* Dark theme code editor
+
+## Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* Monaco Editor
+* Socket.IO Client
+
+### Backend
+
+* Node.js
+* Express.js
+* Socket.IO
+* CORS
+
+## Project Structure
+
+```text
+real-time-code-editor/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── server/
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
+```
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Kalibaranwal/real-time-code-collaboration.git
+```
+
+### Install Frontend Dependencies
+
+```bash
+cd client
+npm install
+```
+
+### Install Backend Dependencies
+
+```bash
+cd ../server
+npm install
+```
+
+## Run Backend
+
+```bash
+cd server
+node server.js
+```
+
+## Run Frontend
+
+```bash
+cd client
+npm run dev
+```
+
+## Author
+
+Kalibaranwal
+
+Built as a full-stack project to learn WebSockets and real-time collaboration systems.
